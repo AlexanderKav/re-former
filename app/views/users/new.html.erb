@@ -1,0 +1,23 @@
+<h1>Create a New User</h1>
+
+<form action="/users" method="post" accept-charset="UTF-8" data-turbo="false">
+  <!-- CSRF token (Rails requires this!) -->
+  <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+
+  <label for="username">Username:</label>
+  <input type="text" name="user[username]" id="username">
+
+  <br><br>
+
+  <label for="email">Email:</label>
+  <input type="email" name="user[email]" id="email">
+
+  <br><br>
+
+  <label for="password">Password:</label>
+  <input type="password" name="user[password]" id="password">
+
+  <br><br>
+
+  <input type="submit" value="Create User">
+</form>
